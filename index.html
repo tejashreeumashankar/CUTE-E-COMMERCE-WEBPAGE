@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>PaperPop | Cute stationery store</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>🌸 PaperPop</h1>
+
+    <input
+      id="search"
+      type="search"
+      placeholder="Search stationery"
+      aria-label="Search stationery"
+    >
+
+    <a href="#cart">
+      Cart (<span id="count">0</span>)
+    </a>
+  </header>
+
+  <main>
+    <section class="banner" aria-label="Store offer">
+      <h2>Cute supplies for happy study days</h2>
+      <p>Free delivery from ₹500</p>
+    </section>
+
+    <nav id="filters" aria-label="Categories"></nav>
+
+    <p id="none" hidden>
+      No items match your search.
+    </p>
+
+    <section id="products" aria-label="Products"></section>
+
+    <section id="cart">
+      <h2>Your cart</h2>
+
+      <div id="items"></div>
+      <div id="summary"></div>
+
+      <button id="checkout">
+        Preview checkout
+      </button>
+    </section>
+  </main>
+
+  <dialog id="dialog">
+    <h2>Order preview</h2>
+
+    <p>
+      <strong>
+        Demo only. No order is placed and no payment is taken.
+      </strong>
+    </p>
+
+    <ul id="preview"></ul>
+    <p id="previewTotal"></p>
+
+    <form method="dialog">
+      <button>Close</button>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

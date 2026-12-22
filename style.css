@@ -1,0 +1,213 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  background: #fff6ee;
+  color: #2b1d3a;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #4b2a6b;
+  color: #fff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+header a {
+  color: #2b1d3a;
+  background: #ffc857;
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  max-width: 960px;
+  margin: auto;
+  padding: 20px 14px;
+}
+
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+  border-bottom: 5px solid #ff7a59;
+}
+
+.card .image {
+  font-size: 3.5rem;
+}
+
+.card h3 {
+  margin: 8px 0 0;
+  font-size: 1.05rem;
+}
+
+.card small {
+  color: #6b5b7b;
+}
+
+button {
+  font: inherit;
+  border: 0;
+  border-radius: 8px;
+  padding: 9px 14px;
+  background: #4b2a6b;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid #ff7a59;
+  outline-offset: 2px;
+}
+
+#cart {
+  scroll-margin-top: 80px;
+  margin-top: 28px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 8px 4px;
+  border-bottom: 1px solid #eee;
+}
+
+td button {
+  padding: 4px 10px;
+}
+
+dialog {
+  border: 0;
+  border-radius: 14px;
+  width: min(420px, 92vw);
+}
+
+dialog::backdrop {
+  background: rgba(43, 29, 58, 0.65);
+}
+
+@media (max-width: 560px) {
+  thead {
+    display: none;
+  }
+
+  tr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+  }
+
+  td {
+    border: 0;
+  }
+
+  td:first-child {
+    width: 100%;
+    font-weight: bold;
+  }
+}
+
+/* PaperPop pastel theme with a cute doodle background */
+body {
+  background: #ffeef6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cg font-size='26' opacity='.3'%3E%3Ctext x='12' y='40'%3E🌸%3C/text%3E%3Ctext x='96' y='68'%3E✏️%3C/text%3E%3Ctext x='38' y='118'%3E⭐%3C/text%3E%3Ctext x='112' y='146'%3E🎀%3C/text%3E%3C/g%3E%3C/svg%3E");
+}
+
+header {
+  background: #ff8fbd;
+  gap: 10px;
+  flex-wrap: wrap;
+  z-index: 1;
+}
+
+#search {
+  flex: 1;
+  min-width: 140px;
+  font: inherit;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 20px;
+}
+
+.banner {
+  background: linear-gradient(120deg, #cdb4ff, #ffd6a5);
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+}
+
+.banner h2,
+.banner p {
+  margin: 4px;
+}
+
+#filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+#filters button {
+  background: #fff;
+  color: #5b3472;
+}
+
+#filters button[aria-pressed="true"],
+button {
+  background: #8a5cc2;
+  color: #fff;
+}
+
+.card {
+  border-bottom-color: #ff8fbd;
+}
+
+.card[hidden] {
+  display: none;
+}
+
+#cart {
+  scroll-margin-top: 130px;
+}

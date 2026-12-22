@@ -1,2 +1,10 @@
-# CUTE-E-COMMERCE-WEBPAGE
-PaperPop is a cute online stationery store built with HTML, CSS and JavaScript. Search and filter products, add them to your cart, change quantities and see totals with delivery charges update instantly. Includes a demo checkout preview, a saved cart using localStorage and a responsive pastel design for phones and computers. No real payments.
+# PaperPop stationery store
+Option chosen: Mini E-Commerce (HTML, CSS, JavaScript).
+
+## How totals are calculated
+- Line total = price × quantity
+- Subtotal = sum of line totals (using `reduce`)
+- Delivery = ₹40 if the subtotal is below ₹500, free at ₹500 or more (and ₹0 for an empty cart)
+- Grand total = subtotal + delivery
+
+Checkout is a demonstration only. No payment is taken.
